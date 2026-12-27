@@ -27,7 +27,6 @@ Briefly runs as a simple pipeline:
 5. **Deliver** — Sends the finished digest via email
 
 
-
 ## Tech Stack
 
 | Tool | Role |
